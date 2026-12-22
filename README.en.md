@@ -9,7 +9,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Cordis](https://img.shields.io/badge/Cordis-plugin-FF6B6B?style=flat-square)
 ![tests](https://img.shields.io/badge/tests-35-brightgreen?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-brightgreen?style=flat-square)
+![license](https://img.shields.io/badge/license-MITNC--1.0-red?style=flat-square)
 
 A DeepSeek Harness (DSH) plugin. It hooks `agent/turn-stopping` and, before `turn/end` is written, judges from event structure whether the last step really finished. If not, it uses `agent.steer` to append one line to the same turn and lets it continue.
 
@@ -144,4 +144,4 @@ node --test test/*.test.mjs
 
 ## License
 
-[MIT](LICENSE)
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE).

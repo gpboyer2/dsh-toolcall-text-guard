@@ -2,7 +2,7 @@
   "name": "dsh-toolcall-text-guard",
   "version": "0.1.0",
   "description": "模型干到一半不吭声就收尾时，补一句话让它把活干完。",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "meta": {
     "title": "静默收尾兜底",
     "description": "模型干到一半不吭声就收尾时，补一句话让它把活干完。"
